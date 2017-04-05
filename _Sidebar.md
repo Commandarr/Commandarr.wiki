@@ -2,6 +2,8 @@
 
 * [[About]]
 * [[Installation]]
+    * [[Deploy to Heroku]]
+    * [[Deploy to AWS]]
 * [[FAQ]]
 
 ---
