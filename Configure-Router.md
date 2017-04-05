@@ -6,6 +6,6 @@ To open your applications to outside your network, you'll need to open the speci
 
 **Table of Contents**
 
-* [DD-WRT](##DD-WRT)
+* [DD-WRT](#DD-WRT)
 
 ## DD-WRT
