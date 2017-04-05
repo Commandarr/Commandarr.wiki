@@ -9,6 +9,11 @@
 **Integrations**
 
 * [[Actions on Google Integration]]
+* [[Microsoft Cortana Integration]]
+* [[Amazon Echo Integration]]
+* [[Facebook Integration]]
+* [[Telegram Integration]]
+* [[Twilio Integration]]
 * [[Slack Integration]]
 
 ---
