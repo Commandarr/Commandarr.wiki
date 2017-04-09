@@ -11,7 +11,7 @@
 
 **Integrations**
 
-* [[Actions on Google Integration]]
+* [[Google Assistant Integration]]
 * [[Microsoft Cortana Integration]]
 * [[Amazon Echo Integration]]
 * [[Facebook Integration]]
