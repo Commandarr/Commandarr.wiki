@@ -10,7 +10,9 @@ Forking is a term used by GitHub to copy a projects repository to your own accou
 1. Once forked, under your GitHub account/repository navigate to config/example_config.yaml
 1. Click on the edit icon and change the following:
     * **Name of file:** from *example_config.yaml* to *config.yaml*
+
     You will also need to change the following settings under each application (Sonarr, Radarr and Lidarr)
+
     * **server:addr:** to your servers IP address or dynamic DNS name
     * **server:port:** the port the application is running on *(currently set to default)*
     * **server:ssl:** if you have enabled SSL change the value to *True* or leave as *False*
