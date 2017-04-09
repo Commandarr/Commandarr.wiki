@@ -2,9 +2,9 @@
 
 * [[About]]
 * [[Installation]]
-    * [[Configuring Comandarr]]
-    * [[Deploy to Heroku]]
-    * [[Deploy to AWS]]
+    * [[Configure Comandarr]]
+    * [[Install Webhook]]
+    * [[Install API.ai Agent]]
 * [[FAQ]]
 
 ---
