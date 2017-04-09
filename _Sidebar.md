@@ -2,6 +2,7 @@
 
 * [[About]]
 * [[Installation]]
+    * [[Configuring Comandarr]]
     * [[Deploy to Heroku]]
     * [[Deploy to AWS]]
 * [[FAQ]]
