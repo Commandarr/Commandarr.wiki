@@ -1,0 +1,1 @@
+## Microsoft Cortana is not supported at this time
