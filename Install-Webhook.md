@@ -10,6 +10,7 @@ Comandarr functions in two parts, Webhook (back-end functionality) and API.ai (N
 
 ### Windows
 
+...Documentation required here...
 
 ### Mac OS X/Unix
 
