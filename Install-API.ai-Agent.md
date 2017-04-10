@@ -17,7 +17,7 @@ Comandarr functions in two parts, Webhook (back-end functionality) and API.ai (N
 1. Click on the button **Restore** and select the zip file under the directory api-ai-backup of the Comandarr repository.
 1. Click on the **Fulfillment** menu in the left hand side bar.
 1. Switch the **Enabled** switch to active
-1. Enter the HTTPS URL that we got from ngrok previously under the URL* text field and append */webook* to it (eg. `https://92832de0.ngrok.io/webhook`.
+1. Enter the HTTPS URL that we got from ngrok previously under the URL* text field and append */webook* to it (eg. `https://92832de0.ngrok.io/webhook`).
 1. Click on the **Save** button.
 
 Next add the [[Integrations]] that you wish to use with Comandarr.
