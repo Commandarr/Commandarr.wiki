@@ -16,7 +16,7 @@ Forking is a term used by GitHub to copy a projects repository to your own accou
     * **server:addr:** to your servers IP address or dynamic DNS name
     * **server:port:** the port the application is running on *(currently set to default)*
     * **server:ssl:** if you have enabled SSL change the value to *True* or leave as *False*
-    * **auth:apikey:** the applications API key *(see Get API Key section below)*
+    * **auth:apikey:** the applications API key *(see the **Get API Key** section below)*
     ```
     sonarr:
         server:
