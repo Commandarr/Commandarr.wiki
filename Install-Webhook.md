@@ -25,7 +25,7 @@ Now that Comandarr is running locally we need to open it up to be visible from A
 1. Click on the **Download** button next to **Mac OS X 64-Bit**
 1. Unzip the downloaded zip file.
 1. Open the Terminal and type `ngrok http 5000`. This will now open port 5000 to the internet
-1. Take note of the SSL address `https://ade5d260.ngrok.io`, we will need this in the next step
+1. Take note of the SSL address (eg. `https://ade5d945.ngrok.io`), we will need this in the next step
 
 
 ## Cloud Installation
