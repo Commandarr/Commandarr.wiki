@@ -10,7 +10,27 @@ Comandarr functions in two parts, Webhook (back-end functionality) and API.ai (N
 
 ### Windows
 
-...Documentation required here...
+> ...Documentation required here...
+
+Now that Comandarr is running locally we need to open it up to be visible from API.ai. We can do this with [ngrok](https://ngrok.com/).
+
+1. Go to https://ngrok.com/download
+1. Click on the **Download** button next to **Windows 64-Bit**
+1. Unzip the downloaded zip file.
+1. Open the Terminal and type `ngrok http 5000`. This will now open port 5000 to the internet
+1. A screen like the following will appear:
+    ```
+    ngrok by @inconshreveable
+ 
+    Tunnel Status                 online
+    Version                       2.0/2.0
+    Web Interface                 http://127.0.0.1:4040
+    Forwarding                    http://92832de0.ngrok.io -> localhost:5000
+    Forwarding                    https://92832de0.ngrok.io -> localhost:5000
+ 
+    Connnections                  ttl     opn     rt1     rt5     p50     p90
+                                   0       0      0.00    0.00    0.00    0.00
+    ```
 
 ### Mac OS X/Unix
 
@@ -21,11 +41,24 @@ Comandarr functions in two parts, Webhook (back-end functionality) and API.ai (N
 
 Now that Comandarr is running locally we need to open it up to be visible from API.ai. We can do this with [ngrok](https://ngrok.com/).
 
-1. Go to https://ngrok.com/ and click on the **Download** menu
+1. Go to https://ngrok.com/download
 1. Click on the **Download** button next to **Mac OS X 64-Bit**
 1. Unzip the downloaded zip file.
 1. Open the Terminal and type `ngrok http 5000`. This will now open port 5000 to the internet
-1. Take note of the SSL address (eg. `https://ade5d945.ngrok.io`), we will need this in the next step
+1. A screen like the following will appear:
+    ```
+    ngrok by @inconshreveable
+ 
+    Tunnel Status                 online
+    Version                       2.0/2.0
+    Web Interface                 http://127.0.0.1:4040
+    Forwarding                    http://92832de0.ngrok.io -> localhost:5000
+    Forwarding                    https://92832de0.ngrok.io -> localhost:5000
+ 
+    Connnections                  ttl     opn     rt1     rt5     p50     p90
+                                   0       0      0.00    0.00    0.00    0.00
+    ```
+1. Take note of the HTTPS address (eg. `https://92832de0.ngrok.io`), we will need this in the next step
 
 
 ## Cloud Installation
