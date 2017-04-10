@@ -4,7 +4,7 @@ This article details how to configure the Google Assistant integration for Coman
 
 * Google Account
 * Comandarr API.ai installed
-* Comandarr Python Script installed
+* Comandarr Webhook installed
 
 ## Integration
 
