@@ -4,7 +4,6 @@
 * [[Installation]]
     * [[Install Comandarr]]
     * [[Configure Comandarr]]
-    * [[Install Webhook]]
     * [[Install API.ai Agent]]
 * [[FAQ]]
 
@@ -38,3 +37,4 @@
 **Development**
 
 * [[Contributing]]
+* [[Local Python Server using ngrok]]
