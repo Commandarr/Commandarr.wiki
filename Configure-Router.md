@@ -30,7 +30,7 @@ Below is a list of common routers and steps to take to forward the port.
 
 **Table of Contents**
 
-* [DD-WRT](https://github.com/Comandarr/Comandarr/wiki/Configure-Router/#dd-wrt)
+* [DD-WRT](#dd-wrt)
 
 ### DD-WRT
 
