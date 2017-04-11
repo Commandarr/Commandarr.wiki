@@ -1,3 +1,39 @@
+# NEW
+After installing Comandarr on your Operating System (OS) or on a Cloud service. Open you browser and navigate to `http://127.0.0.1:7676` or the url you set when setting up your cloud service.
+
+The default user credentials are:
+
+* **Username:** admin
+* **Password:** default
+
+## Configure Comandarr Settings
+
+There are specific settings for Comandarr that will need to set first before linking Comandarr to Sonarr, Radarr and Lidarr.
+
+### Authentication
+
+As Comandarr is open to the internet to work, it is **HIGHLY** recommended to change the default username and password to protect yourself. Using Comandarr's menu's go to **Settings** > **General** > **Authentication** and create a new username and password.
+
+## Connect to Sonarr, Radarr & Lidarr
+
+So now we can connect to our apps services, using Comandarr's menu go to **Settings** > **Connect** and click on the on your services card (eg. Sonarr).
+
+Here you'll set Sonarr's server details:
+
+* **IP Address:** 192.168.1.100
+* **Port:** 8989
+* **SSL Enabled:** False
+
+* **API Key:** xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+**NOTES:** *IP address will either be your server's Internal IP Address (local installation) or your networks Public IP Address (cloud installation). If you installed Comandarr on the cloud you will need to open Sonarr to the internet as well, this is done by setting authentication in Sonarr (**Settings** > **General** > **Security** > **Authentication**) and port forwarding Sonarr's port on your router.*
+
+*Sonarr's API KEY will be available in Sonarr's web interface under: **Settings** > **General** > **Security** > **API Key**. Copy the API key into Comandarr's settings for Sonarr.*
+
+---
+
+# OLD
+
 To use Comandarr you will need the following pre-requisites:
 
 * A GitHub Account
