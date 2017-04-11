@@ -2,6 +2,7 @@
 
 * [[About]]
 * [[Installation]]
+    * [[Install Comandarr]]
     * [[Configure Comandarr]]
     * [[Install Webhook]]
     * [[Install API.ai Agent]]
