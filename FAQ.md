@@ -4,7 +4,7 @@ Comandarr is a bot that allows you to communicate with Sonarr, Radarr and Lidarr
 
 ## What devices/apps can I use Comandarr on?
 
-Currently Comandarr is only supported on Google Home and Slack. The following devices and applications are below:
+Currently Comandarr is only supported on Google Home and Slack. The following devices and applications that will be supported in the future are below:
 
 * Amazon Alexa/Echo
 * Microsoft Cortana
