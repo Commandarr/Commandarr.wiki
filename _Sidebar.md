@@ -3,6 +3,7 @@
 * [[About]]
 * [[Installation]]
     * [[Install Comandarr]]
+    * [[Configure Router]]
     * [[Configure Comandarr]]
     * [[Install API.ai Agent]]
 * [[FAQ]]
@@ -25,7 +26,6 @@
 
 * [[Access Sonarr/Radarr Remotely]]
     * [[Configure Authentication]]
-    * [[Configure Router]]
     * [[Configure Dynamic DNS]]
 
 ---
